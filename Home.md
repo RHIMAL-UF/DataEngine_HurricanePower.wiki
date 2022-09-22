@@ -36,7 +36,7 @@ Coming soon.
 ## Development Team
 The software is jointly developed by the University of Florida and the University of Utah.
 ### PIs of the project:
-[Dr. Zhaoxia Pu] (https://www.inscc.utah.edu/~pu/) 
+[Dr. Zhaoxia Pu](https://www.inscc.utah.edu/~pu/) 
 
 Professor, Dept. of Atmospheric Sciences, University of Utah
 
@@ -45,10 +45,10 @@ Professor, Dept. of Atmospheric Sciences, University of Utah
 
 Associate Professor, Elect & Computer Engineering, University of Utah
 
-[website] (https://ardakani.ece.utah.edu/)
+[website](https://ardakani.ece.utah.edu/)
 
-[Dr. Gaby Ou] (https://www.essie.ufl.edu/people/name/ge-ou/)
+[Dr. Gaby Ou](https://www.essie.ufl.edu/people/name/ge-ou/)
 
-[website] (https://rhimal.essie.ufl.edu/)
+[website](https://rhimal.essie.ufl.edu/)
 
 ### Students contributors:
