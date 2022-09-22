@@ -30,6 +30,18 @@ The user manual will guide the user to test and generate hurricane-impacted powe
 
 ## Development Manual
 The development manual will enable advanced and experienced users to use this modular open source data engine to evaluate other scenarios.
+
 Coming soon.
 
 ## Development Team
+The software is jointly developed by the University of Florida and the University of Utah.
+PIs of the project:
+[Dr. Zhaoxia Pu] (https://www.inscc.utah.edu/~pu/) 
+Professor, Dept. of Atmospheric Sciences, University of Utah
+[Dr. Mostafa Ardakani](https://faculty.utah.edu/u6008459-Mostafa_Sahraei-Ardakani/hm/index.hml)
+Associate Professor, Elect & Computer Engineering, University of Utah
+[website] (https://ardakani.ece.utah.edu/)
+[Dr. Gaby Ou] (https://www.essie.ufl.edu/people/name/ge-ou/)
+[website] (https://rhimal.essie.ufl.edu/)
+
+Students contributors:
