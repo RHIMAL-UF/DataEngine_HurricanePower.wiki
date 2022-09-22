@@ -9,7 +9,7 @@ Power systems are vulnerable to severe weather events like hurricanes. The physi
 
 The research of power system resilience analysis, planning, proactive action and reaction, and retrofit is facing the critical challenge of the lack of comprehensive and realistic study of the power system vulnerabilities due to the scarcity of real power infrastructural and system data and proper data integration schemes. Therefore, a physics-law-based data generation engine is developed to fill these gaps. The data generation engine includes four elements, A. hazard model, B. infrastructural mapping, C. infrastructural damage simulation, and D. power network simulation. Figure 1 depicts the data flow of the data generation engine.
 
-![Data Generation Engine Objective](https://github.com/GabyOu/DataEngine_HurricanePower/blob/main/Github_wiki_overview.jpg)
+![Data Generation Engine Objective](https://github.com/GabyOu/MSource/blob/main/Data_Engin_Github_wiki_overview.jpg)
 Figure 1. The dataflow of Elements in the Data Generation Engine
 
 ## Software Installation Guide
@@ -23,7 +23,7 @@ Here, a brief description of the needed packages is included.
 * Create Python Local Virtual Environment
 * Install the requirements.txt dependency file in the build Python Virtual Environment
 
-The details of the installation guide can be found [here](https://github.com/GabyOu/DataEngine_HurricanePower/blob/main/Installation.pdf).
+The details of the installation guide can be found [here](https://github.com/GabyOu/MSource/blob/main/Data_Engine_Installation%20Guide_v1.docx).
 
 ## User Manual
 
