@@ -5,9 +5,9 @@ The main objective of the data generation engine is to simulate power infrastruc
 This wiki page contains the information you need to know more about the background, methodologies, and how to use the software provided.
 
 ## Background
+Power systems are vulnerable to severe weather events like hurricanes. The physical infrastructure of the power system, such as the transmission towers, poles, and substations, are impacted by the hazard loadings (wind speed, flood level) that exceed the design limit. The physical damage to the power infrastructure leads to the topology and network change of the power system and, therefore, power disruption and outage.
 
-## Main Modules of the Software
-
+The research of power system resilience analysis, planning, proactive action and reaction, and retrofit is facing the critical challenge of the lack of comprehensive and realistic study of the power system vulnerabilities due to the scarcity of real power infrastructural and system data and proper data integration schemes. Therefore, a physics-law-based data generation engine is developed to fill these gaps. The data generation engine includes four elements, A. hazard model, B. infrastructural mapping, C. infrastructural damage simulation, and D. power network simulation. Figure 1 depicts the data flow of the data generation engine.
 
 ## Installation Guide
 The bulk part of the software is developed with the python programming language and is tested with python version 3.6.
