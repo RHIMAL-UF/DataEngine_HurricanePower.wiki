@@ -4,7 +4,10 @@ The main objective of the data generation engine is to simulate power infrastruc
 
 This wiki page contains the information you need to know more about the background, methodologies, and how to use the software provided.
 
-Background
+## Background
 
-Installation Guide
+## Installation Guide
+The bulk part of the software is developed with python programming language and is tested with python version 3.6. 
+
+
 
