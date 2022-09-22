@@ -24,8 +24,7 @@ Here, a brief description of the needed packages is included.
 * Create Python Local Virtual Environment
 * Install the requirements.txt dependency file in the build Python Virtual Environment
 
-The details of the installation guide can be found .
-[HERE](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9628891/Data_Engine_Installation.Guide_v1.docx)
+The details of the installation guide can be found [HERE](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9628891/Data_Engine_Installation.Guide_v1.docx).
 
 
 ## User Manual
