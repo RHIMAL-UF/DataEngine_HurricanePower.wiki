@@ -9,5 +9,6 @@ This wiki page contains the information you need to know more about the backgrou
 ## Installation Guide
 The bulk part of the software is developed with python programming language and is tested with python version 3.6. 
 
+The details of the installation guide can be found [here](https://github.com/GabyOu/DataEngine_HurricanePower/blob/main/Installation.pdf).
 
 
