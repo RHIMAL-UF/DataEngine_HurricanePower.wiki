@@ -35,7 +35,7 @@ Coming soon.
 
 ## Development Team
 The software is jointly developed by the University of Florida and the University of Utah.
-### PIs of the project:
+### Project PIs
 [Dr. Zhaoxia Pu](https://faculty.utah.edu/u0439327-ZHAOXIA_PU/hm/index.hml) 
 
 [Research team website](https://www.inscc.utah.edu/~pu/)
@@ -54,4 +54,9 @@ Associate Professor, Elect & Computer Engineering, University of Utah
 
 Assistant Professor, Civil and Coastal Engineering, University of Florida
 
-### Students contributors:
+### Students contributors
+Dr. Xin Li
+
+Xiao Zhu
+
+Fatemeh Jafarishiadeh
