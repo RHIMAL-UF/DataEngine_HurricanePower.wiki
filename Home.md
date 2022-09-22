@@ -36,7 +36,9 @@ Coming soon.
 ## Development Team
 The software is jointly developed by the University of Florida and the University of Utah.
 ### PIs of the project:
-[Dr. Zhaoxia Pu](https://www.inscc.utah.edu/~pu/) 
+[Dr. Zhaoxia Pu](https://faculty.utah.edu/u0439327-ZHAOXIA_PU/hm/index.hml) 
+
+[Research team website](https://www.inscc.utah.edu/~pu/)
 
 Professor, Dept. of Atmospheric Sciences, University of Utah
 
