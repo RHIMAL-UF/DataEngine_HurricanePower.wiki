@@ -40,16 +40,12 @@ The software is jointly developed by the University of Florida and the Universit
 
 Professor, Dept. of Atmospheric Sciences, University of Utah
 
-[Dr. Mostafa Ardakani](https://faculty.utah.edu/u6008459-Mostafa_Sahraei-Ardakani/hm/index.hml)
+[Dr. Mostafa Ardakani](https://faculty.utah.edu/u6008459-Mostafa_Sahraei-Ardakani/hm/index.hml) [website](https://ardakani.ece.utah.edu/)
 
+Associate Professor, Elect & Computer Engineering, University of Utah 
 
-Associate Professor, Elect & Computer Engineering, University of Utah
+[Dr. Gaby Ou](https://www.essie.ufl.edu/people/name/ge-ou/) [website](https://rhimal.essie.ufl.edu/)
 
-[website](https://ardakani.ece.utah.edu/)
-
-[Dr. Gaby Ou](https://www.essie.ufl.edu/people/name/ge-ou/)
 Assistant Professor, Civil and Coastal Engineering, University of Florida
-
-[website](https://rhimal.essie.ufl.edu/)
 
 ### Students contributors:
