@@ -10,11 +10,12 @@ Power systems are vulnerable to severe weather events like hurricanes. The physi
 The research of power system resilience analysis, planning, proactive action and reaction, and retrofit is facing the critical challenge of the lack of comprehensive and realistic study of the power system vulnerabilities due to the scarcity of real power infrastructural and system data and proper data integration schemes. Therefore, a physics-law-based data generation engine is developed to fill these gaps. The data generation engine includes four elements, A. hazard model, B. infrastructural mapping, C. infrastructural damage simulation, and D. power network simulation. Figure 1 depicts the data flow of the data generation engine.
 
 ![Data Generation Engine Objective](https://github.com/GabyOu/DataEngine_HurricanePower/blob/main/Github_wiki_overview.jpg)
-
 Figure 1. The dataflow of Elements in the Data Generation Engine
 
-## Installation Guide
+## Software Installation Guide
 The bulk part of the software is developed with the python programming language and is tested with python version 3.6.
+The IBM CPLEX Optimization software is used to calculate the power dispatch after damage impacted the topology of the network.
+
 Here, a brief description of the needed packages is included.
 * Download and install Python, Anaconda, and Python IDEs (Spider, Pycharm)
 * Download and install IBM CPLEX Optimization software
