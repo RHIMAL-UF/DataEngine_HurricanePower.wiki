@@ -6,9 +6,19 @@ This wiki page contains the information you need to know more about the backgrou
 
 ## Background
 
+## Main Modules of the Software
+
+
 ## Installation Guide
-The bulk part of the software is developed with python programming language and is tested with python version 3.6. 
+The bulk part of the software is developed with the python programming language and is tested with python version 3.6.
+Here, a brief description of the needed packages is included.
+* Download and install Python, Anaconda, and Python IDEs (Spider, Pycharm)
+* Download and install IBM CPLEX Optimization software
+* Setup IBM CPLEX Python API
+* Create Python Local Virtual Environment
+* Install the requirements.txt dependency file in the build Python Virtual Environment
 
 The details of the installation guide can be found [here](https://github.com/GabyOu/DataEngine_HurricanePower/blob/main/Installation.pdf).
 
+## User Manual
 
