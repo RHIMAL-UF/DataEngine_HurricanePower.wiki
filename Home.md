@@ -26,4 +26,10 @@ Here, a brief description of the needed packages is included.
 The details of the installation guide can be found [here](https://github.com/GabyOu/MSource/blob/main/Data_Engine_Installation%20Guide_v1.docx).
 
 ## User Manual
+The user manual will guide the user to test and generate hurricane-impacted power infrastructure and network performance data. The user manual discusses the data and software structures, inputs and outputs, and assumptions in each version of the software, with demonstration benchmark scenarios.
 
+## Development Manual
+The development manual will enable advanced and experienced users to use this modular open source data engine to evaluate other scenarios.
+Coming soon.
+
+## Development Team
