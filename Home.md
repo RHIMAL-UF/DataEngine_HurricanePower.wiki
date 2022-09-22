@@ -48,6 +48,7 @@ Associate Professor, Elect & Computer Engineering, University of Utah
 [website](https://ardakani.ece.utah.edu/)
 
 [Dr. Gaby Ou](https://www.essie.ufl.edu/people/name/ge-ou/)
+Assistant Professor, Civil and Coastal Engineering, University of Florida
 
 [website](https://rhimal.essie.ufl.edu/)
 
