@@ -18,7 +18,7 @@ The user manual will guide the user to test and generate hurricane-impacted powe
 
 There are two code branches on GitHub that can execute the benchmark problem in two ways; the [online version](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/tree/Online-Version) contains a main.py run a user-defined setup but requires an optimization software (default is IBM CPLEX), where the [offline version](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/tree/Offline-Version) includes the main_offline.py file runs a demonstrating scenario where the optimization is solved in advance and used default input parameters for software demonstration purpose.
 
-The user manual for running both versions can be found [here](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/7d504fa00bfa950b9cd56c44905150627f56cb28/Data_Engine_User%20Manual.pdf).
+The user manual for running both versions can be found [here](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/Online-Version/Data_Engine_User%20Manual.pdf).
 
 ## Developer Manual
 The developer manual will enable advanced and experienced users to use this modular open source data engine to evaluate user-defined scenarios.
