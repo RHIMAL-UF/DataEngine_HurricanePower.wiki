@@ -57,7 +57,7 @@ Associate Professor, Elect & Computer Engineering, University of Utah
 [Research team website](https://rhimal.essie.ufl.edu/)
 
 Assistant Professor, Civil and Coastal Engineering, University of Florida
-
+***
 ### Students contributors
 Dr. Xin Li
 
@@ -67,7 +67,7 @@ University of Utah
 
 Wind field data preparation and generation
 
-***
+---
 
 Xiao Zhu
 
@@ -77,7 +77,7 @@ University of Florida
 
 Software development, infrastructural data generation, and infrastructural damage simulation
 
-***
+---
 
 Fatemeh Jafarishiadeh
 
