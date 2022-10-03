@@ -32,8 +32,8 @@ The user manual will guide the user to test and generate hurricane-impacted powe
 
 The user manual can be found [here](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/7d504fa00bfa950b9cd56c44905150627f56cb28/Data_Engine_User%20Manual.pdf).
 
-## Development Manual
-The development manual will enable advanced and experienced users to use this modular open source data engine to evaluate other scenarios.
+## Developer Manual
+The developer manual will enable advanced and experienced users to use this modular open source data engine to evaluate user defined scenarios.
 
 Coming soon.
 
