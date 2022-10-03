@@ -28,7 +28,7 @@ The details of the installation guide can be found here for [MAC OS User](https:
 
 
 ## User Manual
-The user manual will guide the user to test and generate hurricane-impacted power infrastructure and network performance data. The user manual discusses the data and software structures, inputs and outputs, and assumptions in each version of the software, with demonstration benchmark scenarios.
+The user manual will guide the user to test and generate hurricane-impacted power infrastructure and network performance data. This manual summarizes the concept, structure, and implementation of the data generation engine v1, demonstrating the benchmark case study of Texas power system performance during Hurricane Harvey.
 
 The user manual can be found [here](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/7d504fa00bfa950b9cd56c44905150627f56cb28/Data_Engine_User%20Manual.pdf).
 
