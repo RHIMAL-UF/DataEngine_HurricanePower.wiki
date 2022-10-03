@@ -16,7 +16,7 @@ Figure 1. The dataflow of Elements in the Data Generation Engine
 ## User Manual
 The user manual will guide the user to test and generate hurricane-impacted power infrastructure and network performance data. This manual summarizes the concept, structure, and implementation of the data generation engine v1, demonstrating the benchmark case study of Texas power system performance during Hurricane Harvey.
 
-There are two code branches on GitHub that can execute the benchmark problem in two ways; the [online version] (https://github.com/RHIMAL-UF/DataEngine_HurricanePower/tree/Online-Version) contains a main.py run a user-defined setup but requires an optimization software (default is IBM CPLEX), where the [offline version] (https://github.com/RHIMAL-UF/DataEngine_HurricanePower/tree/Offline-Version) includes the main_offline.py file runs a demonstrating scenario where the optimization is solved in advance and used default input parameters for software demonstration purpose.
+There are two code branches on GitHub that can execute the benchmark problem in two ways; the [online version](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/tree/Online-Version) contains a main.py run a user-defined setup but requires an optimization software (default is IBM CPLEX), where the [offline version](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/tree/Offline-Version) includes the main_offline.py file runs a demonstrating scenario where the optimization is solved in advance and used default input parameters for software demonstration purpose.
 
 The user manual can be found [here](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/7d504fa00bfa950b9cd56c44905150627f56cb28/Data_Engine_User%20Manual.pdf).
 
