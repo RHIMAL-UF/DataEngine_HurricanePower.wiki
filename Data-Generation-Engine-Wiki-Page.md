@@ -24,11 +24,13 @@ Here, a brief description of the needed packages is included.
 * Create Python Local Virtual Environment
 * Install the requirements.txt dependency file in the build Python Virtual Environment
 
-The details of the installation guide can be found [HERE](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9628891/Data_Engine_Installation.Guide_v1.docx).
+The details of the installation guide can be found here for [MAC OS User](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/7d504fa00bfa950b9cd56c44905150627f56cb28/Data_Engine_Installation%20Guide_MacOS.pdf) and [Windows OS User](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/7d504fa00bfa950b9cd56c44905150627f56cb28/Data_Engine_Installation%20Guide_WindowsOS.pdf).
 
 
 ## User Manual
 The user manual will guide the user to test and generate hurricane-impacted power infrastructure and network performance data. The user manual discusses the data and software structures, inputs and outputs, and assumptions in each version of the software, with demonstration benchmark scenarios.
+
+The user manual can be found [here](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/7d504fa00bfa950b9cd56c44905150627f56cb28/Data_Engine_User%20Manual.pdf).
 
 ## Development Manual
 The development manual will enable advanced and experienced users to use this modular open source data engine to evaluate other scenarios.
