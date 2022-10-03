@@ -67,6 +67,8 @@ University of Utah
 
 Wind field data preparation and generation
 
+***
+
 Xiao Zhu
 
 Ph.D. Candidate, Civil and Coastal Engineering
@@ -75,6 +77,7 @@ University of Florida
 
 Software development, infrastructural data generation, and infrastructural damage simulation
 
+***
 
 Fatemeh Jafarishiadeh
 
