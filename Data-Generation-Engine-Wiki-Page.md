@@ -13,6 +13,16 @@ The research of power system resilience analysis, planning, proactive action and
 
 Figure 1. The dataflow of Elements in the Data Generation Engine
 
+## User Manual
+The user manual will guide the user to test and generate hurricane-impacted power infrastructure and network performance data. This manual summarizes the concept, structure, and implementation of the data generation engine v1, demonstrating the benchmark case study of Texas power system performance during Hurricane Harvey.
+
+The user manual can be found [here](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/7d504fa00bfa950b9cd56c44905150627f56cb28/Data_Engine_User%20Manual.pdf).
+
+## Developer Manual
+The developer manual will enable advanced and experienced users to use this modular open source data engine to evaluate user-defined scenarios.
+
+Coming soon.
+
 ## Software Installation Guide
 The bulk part of the software is developed with the python programming language and is tested with python version 3.6.
 The IBM CPLEX Optimization software is used to calculate the power dispatch after damage impacted the topology of the network.
@@ -26,16 +36,6 @@ Here, a brief description of the needed packages is included.
 
 The details of the installation guide can be found here for [MAC OS User](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/7d504fa00bfa950b9cd56c44905150627f56cb28/Data_Engine_Installation%20Guide_MacOS.pdf) and [Windows OS User](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/7d504fa00bfa950b9cd56c44905150627f56cb28/Data_Engine_Installation%20Guide_WindowsOS.pdf).
 
-
-## User Manual
-The user manual will guide the user to test and generate hurricane-impacted power infrastructure and network performance data. This manual summarizes the concept, structure, and implementation of the data generation engine v1, demonstrating the benchmark case study of Texas power system performance during Hurricane Harvey.
-
-The user manual can be found [here](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/7d504fa00bfa950b9cd56c44905150627f56cb28/Data_Engine_User%20Manual.pdf).
-
-## Developer Manual
-The developer manual will enable advanced and experienced users to use this modular open source data engine to evaluate user defined scenarios.
-
-Coming soon.
 
 ## Development Team
 The software is jointly developed by the University of Florida and the University of Utah.
