@@ -60,16 +60,26 @@ Assistant Professor, Civil and Coastal Engineering, University of Florida
 
 ### Students contributors
 Dr. Xin Li
+
 Ph.D. Atmospheric Sciences
+
 University of Utah
+
 Wind field data preparation and generation
 
 Xiao Zhu
+
 Ph.D. Candidate, Civil and Coastal Engineering
+
 University of Florida
+
 Software development, infrastructural data generation, and infrastructural damage simulation
 
+
 Fatemeh Jafarishiadeh
+
 Ph.D. Candidate, Electrical and Computer Engineering
+
 University of Utah
+
 Software development and power network simulation
