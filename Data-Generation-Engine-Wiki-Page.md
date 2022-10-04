@@ -5,9 +5,9 @@ The main objective of the data generation engine is to simulate power infrastruc
 This wiki page contains the information you need to know more about the background, methodologies, and how to use the software provided.
 
 Documents provided in this wiki:
-Software installation and code implementation guide - WindowOS [Download](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9709057/Data_Engine_Installation.Guide_WindowsOS.pdf)
-Software installation and code implementation guide - MacOS [Download](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9709060/Data_Engine_Installation.Guide_MacOS.pdf)
-User Manual [Download]()
+**Software installation and code implementation guide - WindowOS [Download](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9709057/Data_Engine_Installation.Guide_WindowsOS.pdf)
+**Software installation and code implementation guide - MacOS [Download](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9709060/Data_Engine_Installation.Guide_MacOS.pdf)
+**User Manual [Download]()
 
 ## Background
 Power systems are vulnerable to severe weather events like hurricanes. The physical infrastructure of the power system, such as the transmission towers, poles, and substations, are impacted by the hazard loadings (wind speed, flood level) that exceed the design limit. The physical damage to the power infrastructure leads to the topology and network change of the power system and, therefore, power disruption and outage.
