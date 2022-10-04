@@ -1,8 +1,13 @@
-Welcome to the DataEngine_HurricanePower wiki page!
+Welcome to the Simulating Transmission Power Infrastructural System Performance during Hurricanes with a Physics-based Data Generation Engine wiki page!
 
 The main objective of the data generation engine is to simulate power infrastructural and network performance during hurricanes with a physics-based process and generate any intermediate data associated with the simulation. The development of this data engine is supported by the National Science Foundation under award 2004658, [Elements: Open Access Data Generation Engine for Bulk Power System under Extreme Windstorms](https://nsf.gov/awardsearch/showAward?AWD_ID=2004658&HistoricalAwards=false).
 
 This wiki page contains the information you need to know more about the background, methodologies, and how to use the software provided.
+
+Documents provided in this wiki:
+Software installation and code implementation guide - WindowOS [Download](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9709057/Data_Engine_Installation.Guide_WindowsOS.pdf)
+Software installation and code implementation guide - MacOS [Download](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9709060/Data_Engine_Installation.Guide_MacOS.pdf)
+User Manual [Download]()
 
 ## Background
 Power systems are vulnerable to severe weather events like hurricanes. The physical infrastructure of the power system, such as the transmission towers, poles, and substations, are impacted by the hazard loadings (wind speed, flood level) that exceed the design limit. The physical damage to the power infrastructure leads to the topology and network change of the power system and, therefore, power disruption and outage.
@@ -18,7 +23,7 @@ The user manual will guide the user to test and generate hurricane-impacted powe
 
 There are two code branches on GitHub that can execute the benchmark problem in two ways; the [online version](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/tree/Online-Version) contains a main.py run a user-defined setup but requires an optimization software (default is IBM CPLEX), where the [offline version](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/tree/Offline-Version) includes the main_offline.py file runs a demonstrating scenario where the optimization is solved in advance and used default input parameters for software demonstration purpose.
 
-The user manual for running both versions can be found [here](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/Online-Version/Data_Engine_User%20Manual.pdf).
+The user manual for running both versions can be found here. [Download]()
 
 ## Developer Manual
 The developer manual will enable advanced and experienced users to use this modular open source data engine to evaluate user-defined scenarios.
@@ -36,8 +41,7 @@ Here, a brief description of the needed packages is included.
 * Create Python Local Virtual Environment
 * Install the requirements.txt dependency file in the build Python Virtual Environment
 
-The details of the installation guide can be found here for [MAC OS User](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/7d504fa00bfa950b9cd56c44905150627f56cb28/Data_Engine_Installation%20Guide_MacOS.pdf) and [Windows OS User](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/blob/7d504fa00bfa950b9cd56c44905150627f56cb28/Data_Engine_Installation%20Guide_WindowsOS.pdf).
-
+The details of the installation guide can be found here for MAC OS User MacOS [Download](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9709060/Data_Engine_Installation.Guide_MacOS.pdf) and Windows OS User [Download](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9709057/Data_Engine_Installation.Guide_WindowsOS.pdf).
 
 ## Development Team
 The software is jointly developed by the University of Florida and the University of Utah.
