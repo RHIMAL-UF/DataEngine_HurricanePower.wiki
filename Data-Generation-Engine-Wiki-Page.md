@@ -41,7 +41,7 @@ Here, a brief description of the needed packages is included.
 * Create Python Local Virtual Environment
 * Install the requirements.txt dependency file in the build Python Virtual Environment
 
-The details of the installation guide can be found here for MAC OS User MacOS [Download](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9709060/Data_Engine_Installation.Guide_MacOS.pdf) and Windows OS User [Download](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9709057/Data_Engine_Installation.Guide_WindowsOS.pdf).
+The details of the installation guide can be found here for MAC OS User [(Download)](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9709060/Data_Engine_Installation.Guide_MacOS.pdf) and Windows OS User [(Download)](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9709057/Data_Engine_Installation.Guide_WindowsOS.pdf).
 
 ## Development Team
 The software is jointly developed by the University of Florida and the University of Utah.
