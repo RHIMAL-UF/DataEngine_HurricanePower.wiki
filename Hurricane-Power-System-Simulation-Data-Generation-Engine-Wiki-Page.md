@@ -7,7 +7,7 @@ This wiki page contains the information you need to know more about the backgrou
 ## Documents provided in this wiki
 * Software installation and code implementation guide - WindowOS [(Download)](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9709057/Data_Engine_Installation.Guide_WindowsOS.pdf)
 * Software installation and code implementation guide - MacOS [(Download)](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9709060/Data_Engine_Installation.Guide_MacOS.pdf)
-* User Manual [(Download)]()
+* User Manual [(Download)](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9729417/Data_Engine_User.Manual_Final.pdf)
 
 ## Background
 Power systems are vulnerable to severe weather events like hurricanes. The physical infrastructure of the power system, such as the transmission towers, poles, and substations, are impacted by the hazard loadings (wind speed, flood level) that exceed the design limit. The physical damage to the power infrastructure leads to the topology and network change of the power system and, therefore, power disruption and outage.
@@ -23,7 +23,7 @@ The user manual will guide the user to test and generate hurricane-impacted powe
 
 There are two code branches on GitHub that can execute the benchmark problem in two ways; the [online version](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/tree/Online-Version) contains a main.py run a user-defined setup but requires an optimization software (default is IBM CPLEX), where the [offline version](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/tree/Offline-Version) includes the main_offline.py file runs a demonstrating scenario where the optimization is solved in advance and used default input parameters for software demonstration purpose.
 
-The user manual for running both versions can be found here [(Download)]().
+The user manual for running both versions can be found here [(Download)](https://github.com/RHIMAL-UF/DataEngine_HurricanePower/files/9729417/Data_Engine_User.Manual_Final.pdf)
 
 ## Developer Manual
 The developer manual will enable advanced and experienced users to use this modular open source data engine to evaluate user-defined scenarios.
